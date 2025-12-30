@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.fasterxml.jackson.annotation.JsonManagedReference"/>
+    <fullyQualifiedTypeName name="com.fasterxml.jackson.annotation.JsonBackReference"/>
+    <fullyQualifiedTypeName name="lombok.ToString"/>
+    <fullyQualifiedTypeName name="practise.Inverstor"/>
+    <fullyQualifiedTypeName name="practise.CalCulator"/>
+    <fullyQualifiedTypeName name="practise.B"/>
+    <fullyQualifiedTypeName name="practise.A"/>
+</qualifiedTypeNameHistroy>
